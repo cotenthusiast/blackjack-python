@@ -1,0 +1,6 @@
+# IDE files
+.idea/
+
+# python cache
+__pycache__/
+*.pyc
